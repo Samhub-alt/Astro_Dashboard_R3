@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generated_at": "2026-12-10 13:00:08 IST",
+    "generated_at": "2026-12-11 14:35:42 IST",
     "engine": "SAM Astro v5.0 \u2014 Swiss Ephemeris + Lahiri Ayanamsa",
     "nifty_nat": "NSE: Nov 3, 1994, 09:55 IST, Mumbai | Moon: Swati Nak#14",
     "phases": "5 phases | 2,768 NIFTY days | 47 backtested signals",
-    "ayanamsa": 24.2334
+    "ayanamsa": 24.2335
   },
-  "date": "2026-12-10",
-  "display": "Thursday, 10 December 2026",
-  "score": 2,
-  "verdict": "MILD BULL",
-  "accuracy": "52-58%",
-  "color": "yellow",
+  "date": "2026-12-11",
+  "display": "Friday, 11 December 2026",
+  "score": -4,
+  "verdict": "BEAR",
+  "accuracy": "64-74%",
+  "color": "red",
   "skip_day": false,
   "signals": [
     {
-      "type": "bull",
-      "pts": 1,
-      "text": "Mula = Tikshna nature (sharp) \u2014 +4.0% edge",
+      "type": "bear",
+      "pts": -2,
+      "text": "Purva Ashadha = Ugra nature (harsh) \u2014 \u22126.6% edge \u2605\u2605\u2605",
       "cat": "Vedic"
     },
     {
@@ -25,6 +25,18 @@
       "pts": 1,
       "text": "Shukla Paksha (waxing moon)",
       "cat": "Vedic"
+    },
+    {
+      "type": "bear",
+      "pts": -2,
+      "text": "Moon-Saturn Square 90\u00b0 \u2014 40.4% bull \u2605",
+      "cat": "Aspect"
+    },
+    {
+      "type": "bear",
+      "pts": -1,
+      "text": "Guru-Chandal (Jup-Rahu/Ketu) \u2014 amplifies bear when F30 down \u2605\u2605\u2605",
+      "cat": "Yoga"
     }
   ],
   "timeline": [
@@ -56,77 +68,21 @@
       "mins": 586,
       "time": "09:46",
       "type": "hora",
-      "label": "Venus Hora",
-      "note": "Bull energy | until 10:41",
-      "subtype": "bull"
-    },
-    {
-      "mins": 628,
-      "time": "10:28",
-      "type": "pada",
-      "label": "Moon Pada 3 \u2014 Watch Price Action",
-      "note": "Pada 3 energy shift \u2014 small reversal risk",
-      "subtype": "watch"
-    },
-    {
-      "mins": 628,
-      "time": "10:28",
-      "type": "pada",
-      "label": "Moon Pada 4 \u2014 Watch Price Action",
-      "note": "Pada 4 energy shift \u2014 small reversal risk",
-      "subtype": "watch"
-    },
-    {
-      "mins": 628,
-      "time": "10:28",
-      "type": "pada",
-      "label": "Moon Pada 1 \u2014 Watch Price Action",
-      "note": "Pada 1 energy shift \u2014 small reversal risk",
-      "subtype": "watch"
-    },
-    {
-      "mins": 628,
-      "time": "10:28",
-      "type": "pada",
-      "label": "Moon Pada 2 \u2014 Watch Price Action",
-      "note": "Pada 2 energy shift \u2014 small reversal risk",
-      "subtype": "watch"
-    },
-    {
-      "mins": 628,
-      "time": "10:28",
-      "type": "pada",
-      "label": "Moon Pada 3 \u2014 Watch Price Action",
-      "note": "Pada 3 energy shift \u2014 small reversal risk",
-      "subtype": "watch"
-    },
-    {
-      "mins": 628,
-      "time": "10:28",
-      "type": "pada",
-      "label": "Moon Pada 4 \u2014 Watch Price Action",
-      "note": "Pada 4 energy shift \u2014 small reversal risk",
-      "subtype": "watch"
-    },
-    {
-      "mins": 628,
-      "time": "10:28",
-      "type": "pada",
-      "label": "Moon Pada 1 \u2014 Watch Price Action",
-      "note": "Pada 1 energy shift \u2014 small reversal risk",
-      "subtype": "watch"
+      "label": "Saturn Hora",
+      "note": "Bear energy | until 10:41",
+      "subtype": "bear"
     },
     {
       "mins": 641,
       "time": "10:41",
       "type": "hora",
-      "label": "Mercury Hora",
-      "note": "Neutral energy | until 11:36",
-      "subtype": "neutral"
+      "label": "Jupiter Hora",
+      "note": "Bull energy | until 11:36",
+      "subtype": "bull"
     },
     {
-      "mins": 675,
-      "time": "11:15",
+      "mins": 683,
+      "time": "11:23",
       "type": "tithi",
       "label": "Tithi \u2192 Tritiya",
       "note": "New bear tithi energy from now",
@@ -136,9 +92,9 @@
       "mins": 696,
       "time": "11:36",
       "type": "hora",
-      "label": "Moon Hora",
-      "note": "Neutral energy | until 12:31",
-      "subtype": "neutral"
+      "label": "Mars Hora",
+      "note": "Bear energy | until 12:31",
+      "subtype": "bear"
     },
     {
       "mins": 720,
@@ -152,25 +108,81 @@
       "mins": 751,
       "time": "12:31",
       "type": "hora",
-      "label": "Saturn Hora",
-      "note": "Bear energy | until 13:26",
-      "subtype": "bear"
+      "label": "Sun Hora",
+      "note": "Bull energy | until 13:26",
+      "subtype": "bull"
     },
     {
       "mins": 806,
       "time": "13:26",
       "type": "hora",
-      "label": "Jupiter Hora",
+      "label": "Venus Hora",
       "note": "Bull energy | until 14:21",
       "subtype": "bull"
+    },
+    {
+      "mins": 810,
+      "time": "13:30",
+      "type": "pada",
+      "label": "Moon Pada 3 \u2014 Watch Price Action",
+      "note": "Pada 3 energy shift \u2014 small reversal risk",
+      "subtype": "watch"
+    },
+    {
+      "mins": 810,
+      "time": "13:30",
+      "type": "pada",
+      "label": "Moon Pada 4 \u2014 Watch Price Action",
+      "note": "Pada 4 energy shift \u2014 small reversal risk",
+      "subtype": "watch"
+    },
+    {
+      "mins": 810,
+      "time": "13:30",
+      "type": "pada",
+      "label": "Moon Pada 1 \u2014 Watch Price Action",
+      "note": "Pada 1 energy shift \u2014 small reversal risk",
+      "subtype": "watch"
+    },
+    {
+      "mins": 810,
+      "time": "13:30",
+      "type": "pada",
+      "label": "Moon Pada 2 \u2014 Watch Price Action",
+      "note": "Pada 2 energy shift \u2014 small reversal risk",
+      "subtype": "watch"
+    },
+    {
+      "mins": 810,
+      "time": "13:30",
+      "type": "pada",
+      "label": "Moon Pada 3 \u2014 Watch Price Action",
+      "note": "Pada 3 energy shift \u2014 small reversal risk",
+      "subtype": "watch"
+    },
+    {
+      "mins": 810,
+      "time": "13:30",
+      "type": "pada",
+      "label": "Moon Pada 4 \u2014 Watch Price Action",
+      "note": "Pada 4 energy shift \u2014 small reversal risk",
+      "subtype": "watch"
+    },
+    {
+      "mins": 810,
+      "time": "13:30",
+      "type": "pada",
+      "label": "Moon Pada 1 \u2014 Watch Price Action",
+      "note": "Pada 1 energy shift \u2014 small reversal risk",
+      "subtype": "watch"
     },
     {
       "mins": 861,
       "time": "14:21",
       "type": "hora",
-      "label": "Mars Hora",
-      "note": "Bear energy | until 15:16",
-      "subtype": "bear"
+      "label": "Mercury Hora",
+      "note": "Neutral energy | until 15:16",
+      "subtype": "neutral"
     },
     {
       "mins": 900,
@@ -192,9 +204,9 @@
       "mins": 916,
       "time": "15:16",
       "type": "hora",
-      "label": "Sun Hora",
-      "note": "Bull energy | until 16:11",
-      "subtype": "bull"
+      "label": "Moon Hora",
+      "note": "Neutral energy | until 16:11",
+      "subtype": "neutral"
     },
     {
       "mins": 930,
@@ -215,6 +227,15 @@
   ],
   "setups": [
     {
+      "id": "trend_bear_setup",
+      "label": "Bear Trend Setup",
+      "condition": "IF F30 < -0.3% AND 5+ consecutive DOWN bars in first 90min",
+      "target": "Low forms at close (33.7% of bear days) \u2014 hold until 14:30+",
+      "accuracy": "84.6%",
+      "stop": "Above first 30-min high",
+      "type": "bear"
+    },
+    {
       "id": "session_tracker",
       "label": "3-Session Tracker",
       "condition": "Morning (09:15-10:45) \u2192 Mid (11:00-13:00) \u2192 Afternoon (14:30-15:30)",
@@ -225,18 +246,6 @@
     }
   ],
   "weekly": [
-    {
-      "date": "2026-12-11",
-      "display": "Fri 11 Dec",
-      "nak": "Purva Ashadha",
-      "nak_nat": "Ugra",
-      "tithi": "Dwitiya",
-      "paksha": "Shukla",
-      "score": -1,
-      "verdict": "NEUTRAL",
-      "color": "gray",
-      "trade": false
-    },
     {
       "date": "2026-12-14",
       "display": "Mon 14 Dec",
@@ -284,31 +293,43 @@
       "verdict": "BEAR",
       "color": "red",
       "trade": true
+    },
+    {
+      "date": "2026-12-18",
+      "display": "Fri 18 Dec",
+      "nak": "Uttara Bhadrapada",
+      "nak_nat": "Sthira",
+      "tithi": "Navami",
+      "paksha": "Shukla",
+      "score": 0,
+      "verdict": "NEUTRAL",
+      "color": "gray",
+      "trade": false
     }
   ],
   "panchang": {
-    "nakshatra": "Mula",
-    "nak_lord": "Ke",
-    "nak_nature": "Tikshna",
-    "nak_idx": 18,
+    "nakshatra": "Purva Ashadha",
+    "nak_lord": "Ve",
+    "nak_nature": "Ugra",
+    "nak_idx": 19,
     "pada": 2,
     "pada_str": "Pada 2",
     "tithi": "Dwitiya",
     "tithi_num": 2,
     "paksha": "Shukla",
-    "yoga": "Shoola",
-    "karana": "Balava",
+    "yoga": "Ganda",
+    "karana": "Kaulava",
     "moon_elem": "Fire",
-    "moon_pos": "6.1\u00b0 Sag",
-    "sun_pos": "23.8\u00b0 Sco",
-    "moon_speed": 11.872,
+    "moon_pos": "17.9\u00b0 Sag",
+    "sun_pos": "24.9\u00b0 Sco",
+    "moon_speed": 11.811,
     "moon_speed_cat": "Slow",
-    "nse_tara": 5,
-    "nse_tara_name": "Pratyak",
+    "nse_tara": 6,
+    "nse_tara_name": "Sadhana",
     "nse_tara_type": "neutral",
-    "hora_at_open": "Su",
-    "hora_name": "Sun",
-    "hora_nature": "Bull",
+    "hora_at_open": "Mo",
+    "hora_name": "Moon",
+    "hora_nature": "Neutral",
     "sunrise": "07:01",
     "sunset": "18:01",
     "dasha_maha": "Sa",
@@ -318,16 +339,16 @@
   },
   "planets": {
     "Moon": {
-      "lon": 246.06,
+      "lon": 257.9,
       "sign": "Sag",
       "full_sign": "Sagittarius",
-      "nak": "Mula",
-      "speed": 11.872,
+      "nak": "Purva Ashadha",
+      "speed": 11.811,
       "rx": false,
       "combust": false
     },
     "Sun": {
-      "lon": 233.85,
+      "lon": 234.87,
       "sign": "Sco",
       "full_sign": "Scorpio",
       "nak": "Jyeshtha",
@@ -336,61 +357,61 @@
       "combust": false
     },
     "Mercury": {
-      "lon": 221.55,
+      "lon": 223.08,
       "sign": "Sco",
       "full_sign": "Scorpio",
       "nak": "Anuradha",
-      "speed": 1.53,
+      "speed": 1.533,
       "rx": false,
       "combust": false
     },
     "Venus": {
-      "lon": 189.8,
+      "lon": 190.56,
       "sign": "Lib",
       "full_sign": "Libra",
       "nak": "Swati",
-      "speed": 0.748,
+      "speed": 0.764,
       "rx": false,
       "combust": false
     },
     "Mars": {
-      "lon": 130.83,
+      "lon": 131.14,
       "sign": "Leo",
       "full_sign": "Leo",
       "nak": "Magha",
-      "speed": 0.311,
+      "speed": 0.304,
       "rx": false,
       "combust": false
     },
     "Jupiter": {
-      "lon": 122.77,
+      "lon": 122.78,
       "sign": "Leo",
       "full_sign": "Leo",
       "nak": "Magha",
-      "speed": 0.009,
+      "speed": 0.006,
       "rx": false,
       "combust": false
     },
     "Saturn": {
-      "lon": 343.7,
+      "lon": 343.69,
       "sign": "Pis",
       "full_sign": "Pisces",
       "nak": "Uttara Bhadrapada",
-      "speed": -0.002,
-      "rx": true,
+      "speed": 0.0,
+      "rx": false,
       "combust": false
     },
     "Rahu": {
-      "lon": 298.35,
+      "lon": 298.18,
       "sign": "Cap",
       "full_sign": "Capricorn",
       "nak": "Dhanishta",
-      "speed": -0.185,
+      "speed": -0.142,
       "rx": true,
       "combust": false
     },
     "Ketu": {
-      "lon": 118.35,
+      "lon": 118.18,
       "sign": "Can",
       "full_sign": "Cancer",
       "nak": "Ashlesha",
@@ -408,7 +429,7 @@
     "ve_rx": false,
     "ma_rx": false,
     "ju_rx": false,
-    "sa_rx": true,
+    "sa_rx": false,
     "me_combust": false,
     "ju_combust": false,
     "mo_antares": false,
@@ -416,7 +437,7 @@
     "su_algol": false,
     "mo_regulus": false,
     "me_jup_stress": false,
-    "mo_sat_stress": false,
+    "mo_sat_stress": true,
     "ma_sat_stress": false,
     "jup_sat_conj": false
   }
